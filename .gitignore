@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Data and large artifacts are not tracked here -- see README for how to
+# obtain the public BraTS 2020 dataset and regenerate checkpoints/results.
+brats2020/
+external_validation/
+*.pt
+*.pth
+*.npz
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
